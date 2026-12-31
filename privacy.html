@@ -14,7 +14,7 @@
 <h2>How it is used and stored</h2>
 <p>Messages are used only to record and categorise your expenses. Payment messages and emails, and your corrections and rules, are kept in an encrypted database on your phone.</p>
 <h2>Sharing</h2>
-<p>The developer has no server and receives none of your data. To read mail, the app connects directly to Google. Data is not sold or used for advertising, and the developer does not use it to train AI models. It is shared only as described under AI category suggestions.</p>
+<p>The developer has no server and receives none of your data. To read mail, the app connects directly to Google. Data is not sold or used for advertising, and the developer does not use it to train AI models. It is shared only as described under AI category suggestions and Chat.</p>
 <h2>AI category suggestions (optional)</h2>
 <p>Nothing is sent to an AI service unless you add your own API key, and then either ask for suggestions or switch on <b>Suggest after each sync</b>. That setting is off unless you turn it on. While on, the app sends new uncategorised payees after it reads new messages, without asking each time.</p>
 <p>The app sends the service you chose, either Anthropic (Claude) or OpenAI:</p>
@@ -26,6 +26,16 @@
 <p>No SMS or email text is sent, and nothing read from Gmail is sent except a payee name and amount taken from a bank's email.</p>
 <p>The service handles this data under its own API terms. The app asks OpenAI not to store the request. Your API key is kept in the phone's secure storage and is not included in backups.</p>
 <p><b>Save and test</b> on the settings screen sends a fixed test sentence and none of your data.</p>
+<h2>Chat (optional)</h2>
+<p>Chat uses the same API key and service, and sends nothing until you send a message. Messages then send:</p>
+<ul>
+<li>what you type, with numbers of nine digits or more hidden</li>
+<li>the payees you selected, and others the model looks up (at most 30 at a time): names, which can include people's names and UPI IDs, with long numbers hidden, how many times you paid each, the smallest and largest amount, the first and last dates, their categories, and how you paid</li>
+<li>your categories and rules that the model looks up, with how many payments and rules use each category. A rule can name a person.</li>
+<li>the changes it proposes, their effect, and whether you applied or discarded them</li>
+<li>the earlier part of the same chat</li>
+</ul>
+<p>No SMS or email text is sent. Nothing is changed until you press <b>Apply</b>. The app does not keep the chat after you close it. The service handles it under its own API terms; the app asks OpenAI not to store the requests.</p>
 <h2>Backups</h2>
 <p>If you make a backup, it is encrypted with a passphrase you choose and saved where you choose.</p>
 <h2>Removing your data</h2>
