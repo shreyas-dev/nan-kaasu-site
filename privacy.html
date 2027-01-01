@@ -5,7 +5,7 @@
 <title>Nan Kaasu privacy policy</title>
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;color-scheme:light dark}</style>
 <h1>Nan Kaasu privacy policy</h1>
-<p>Last updated: 31 December 2026</p>
+<p>Last updated: 1 January 2027</p>
 <h2>What the app reads</h2>
 <ul>
 <li>SMS messages on the phone, to find bank and card payments.</li>
@@ -14,7 +14,7 @@
 <h2>How it is used and stored</h2>
 <p>Messages are used only to record and categorise your expenses. Payment messages and emails, and your corrections and rules, are kept in an encrypted database on your phone.</p>
 <h2>Sharing</h2>
-<p>The developer has no server and receives none of your data. To read mail, the app connects directly to Google. Data is not sold or used for advertising, and the developer does not use it to train AI models. It is shared only as described under AI category suggestions and Chat.</p>
+<p>The developer has no server and receives none of your data. To read mail, the app connects directly to Google. Data is not sold or used for advertising, and the developer does not use it to train AI models. It is shared only as described under AI category suggestions, Chat and Splitwise.</p>
 <h2>AI category suggestions (optional)</h2>
 <p>Nothing is sent to an AI service unless you add your own API key, and then either ask for suggestions or switch on <b>Suggest after each sync</b>. That setting is off unless you turn it on. While on, the app sends new uncategorised payees after it reads new messages, without asking each time.</p>
 <p>The app sends the service you chose, either Anthropic (Claude) or OpenAI:</p>
@@ -33,10 +33,13 @@
 <li>the payees you selected, and others the model looks up (at most 30 at a time): names, which can include people's names and UPI IDs, with long numbers hidden, how many times you paid each, the smallest and largest amount, the first and last dates, their categories, and how you paid</li>
 <li>single payments the model looks up, for example to split one or to link money a friend paid back (at most 30 at a time): the date, amount, payee (which can be a person's name, with long numbers hidden), whether money went out or came in, how you paid, its category, how it is split, the names and shares of friends you recorded on it and whether they have paid, and which payments it is linked to. Payments you added as cash are included. Your notes are not.</li>
 <li>your categories and rules that the model looks up, with how many payments and rules use each category. A rule can name a person.</li>
+<li>if you use it to split a bill, your Splitwise group names, the names of the people in them and of others you have split with</li>
 <li>the changes it proposes (such as a cash payment, a split or a money-back link), their effect, and whether you applied or discarded them</li>
 <li>the earlier part of the same chat</li>
 </ul>
 <p>No SMS or email text is sent. Nothing is changed until you press <b>Apply</b>. The app does not keep the chat after you close it. The service handles it under its own API terms; the app asks OpenAI not to store the requests.</p>
+<h2>Splitwise (optional)</h2>
+<p>If you switch on the app's accessibility service, which is limited to the Splitwise app, it reads your group names and members from Splitwise and keeps them on your phone, outside backups. When you ask, it puts a bill's description, amount, group, names and shares into Splitwise. Splitwise receives them when you save there, under its own privacy policy.</p>
 <h2>Backups</h2>
 <p>If you make a backup, it is encrypted with a passphrase you choose and saved where you choose.</p>
 <h2>Removing your data</h2>
